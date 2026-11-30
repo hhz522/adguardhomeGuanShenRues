@@ -1,6 +1,6 @@
 [关圣®云去广告DNS 去广告规则列表]
 ! Title: modify.txt
-! Last Modified: 2026-11-30 00:48:51
+! Last Modified: 2026-11-30 15:11:52
 ! Homepage: https://github.com/guandasheng/TheBestAdrules/
 ! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt)
 *-ad.video.yximgs.com*
@@ -674,6 +674,7 @@ fd3e:4f5a:5b81::1              dns.msftncsi.com
 .libaishuo.com^
 -telemetry.officeapps.live.com^
 /193.200.64.24:/
+.stape.net
 .cpa1.ru^
 .tpm.pw^
 -rtb.gravite.net^
@@ -743,7 +744,6 @@ wykop.pl$badfilter
 @@||cmp.inmobi.com^|
 @@||api.karte.io^|
 @@|affiliate.notion.so^|
-.stape.net
 @@||links.e.theatlantic.com^|
 @@||go.adjust.com^|
 @@||goto.walmart.com^|
