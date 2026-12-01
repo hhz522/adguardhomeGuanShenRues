@@ -1,6 +1,6 @@
 [关圣®云去广告DNS 去广告规则列表]
 ! Title: hosts.txt
-! Last Modified: 2026-12-01 04:58:09
+! Last Modified: 2026-12-01 23:07:10
 ! Homepage: https://github.com/guandasheng/TheBestAdrules/
 ! 👇This Part Merge from: GOODBYEADS (https://github.com/Potterli20/file/releases/download/github-hosts/Accelerate-Hosts.txt)
 104.18.15.62                   static-assets-prod.epicgames.com
@@ -1357,7 +1357,6 @@
 0.0.0.0 bank10.ads.dt.mydas.mobi
 0.0.0.0 match.sync.ad.cpe.dotomi.com
 0.0.0.0 ads24.focalink.com
-0.0.0.0 accruewell.pro
 0.0.0.0 lorviatex-pro.com
 0.0.0.0 mobile.juicyads.com
 0.0.0.0 ads.doublemax.net
@@ -1740,6 +1739,7 @@
 0.0.0.0 ads.blogdrive.com
 0.0.0.0 goads.pro
 0.0.0.0 ad.beihai365.com
+0.0.0.0 analytics.csasecurityapp.com
 0.0.0.0 8cbbwu.vsohu.admaster.com.cn
 0.0.0.0 ad.eurosport.com
 0.0.0.0 analytics.metalocator.com
@@ -1799,7 +1799,6 @@
 0.0.0.0 item.mediav.com
 0.0.0.0 gbp.ebayadvertising.triadretail.net
 0.0.0.0 api.oppa888.com
-0.0.0.0 click4.pro
 0.0.0.0 adobe.tt.omtrdc.net
 0.0.0.0 ads16-normal-hl.zijieapi.com
 0.0.0.0 sgfw.adsafeprotected.com
@@ -2920,7 +2919,6 @@
 0.0.0.0 rtb.adxsenmeng.com
 0.0.0.0 crispadvertising.com
 0.0.0.0 show-g.mediav.com
-0.0.0.0 hl1n.pro
 0.0.0.0 smr.snssdk.com
 0.0.0.0 ads3.fingersoft.net
 0.0.0.0 dsp-idea.cdn.bcebos.com
@@ -3480,6 +3478,7 @@
 0.0.0.0 js2.ad-score.com
 0.0.0.0 cd.ladsp.com
 0.0.0.0 ad.api.fello.net
+0.0.0.0 soul-ad.soulapp.cn
 0.0.0.0 bigdata.advmob.cn
 0.0.0.0 click.union.ucweb.com
 0.0.0.0 out1.cityads.com
@@ -4754,7 +4753,6 @@
 0.0.0.0 img.alimama.cn
 0.0.0.0 rtb21.adscience.nl
 0.0.0.0 ads.kure.tv
-0.0.0.0 candordividholden-uk.pro
 0.0.0.0 floatingads.madisonavenue.com
 0.0.0.0 ref.ad-brix.com
 0.0.0.0 adjust-net.jp
@@ -4809,6 +4807,7 @@
 0.0.0.0 safeoffers.pro
 0.0.0.0 ad.adorika.com
 0.0.0.0 ads.oneplace.com
+0.0.0.0 souka.iptvzj.com
 0.0.0.0 adsys.townnews.com
 0.0.0.0 adsspace.net
 0.0.0.0 api-iam.intercom.io
@@ -4877,6 +4876,7 @@
 0.0.0.0 kylvarix-pro.com
 0.0.0.0 c.click.alimama.com
 0.0.0.0 adnewnc.app.autohome.com.cn
+0.0.0.0 calabvent-pro.pages.dev
 0.0.0.0 click.hm.baidu.com
 0.0.0.0 ads.morningstar.com
 0.0.0.0 data.api.kaffnet.com
@@ -5169,7 +5169,6 @@
 0.0.0.0 apps.bytesfield.com
 0.0.0.0 api.bayimob.com
 0.0.0.0 sdk.native123.com
-0.0.0.0 candor-dividholden.pro
 0.0.0.0 ads.fotosidan.se
 0.0.0.0 cdn1.smartadserver.com
 0.0.0.0 mvads.kugou.com
@@ -6905,6 +6904,7 @@
 0.0.0.0 imgx.mediav.com
 0.0.0.0 cf.iadsdk.apple.com
 0.0.0.0 hzs8.cnzz.com
+0.0.0.0 brightcapitgate-pro.pages.dev
 0.0.0.0 mx00.cityads.com
 0.0.0.0 adimg.activeadv.net
 0.0.0.0 pubads.g.doubleclick.net
@@ -8128,7 +8128,6 @@
 0.0.0.0 ad.turn.com
 0.0.0.0 pr.analytics.console.aws.a2z.com
 0.0.0.0 gecko-hl.snssdk.com
-0.0.0.0 deltanzio-pro-760.com
 0.0.0.0 183.61.170.21
 0.0.0.0 ad-cdn.technoratimedia.com
 0.0.0.0 adv.anhsangvacuocsong.vn
@@ -8801,6 +8800,7 @@
 0.0.0.0 ads.hulu.com.edgesuite.net
 0.0.0.0 s34.cnzz.com
 0.0.0.0 acunai-tr.pro
+0.0.0.0 sourcoireadvisory.com
 0.0.0.0 ad.tatatimes.com
 0.0.0.0 analytics.phando.com
 0.0.0.0 idealadvertising.net
@@ -8916,7 +8916,6 @@
 0.0.0.0 p3p.mmstat.com
 0.0.0.0 magento-analytics.com
 0.0.0.0 ad.track.66mobi.com
-0.0.0.0 finzy7-ad49.sbs
 0.0.0.0 mi.adinterax.com
 0.0.0.0 ad.adsrvr.com
 0.0.0.0 ad.intl.xiaomi.com
@@ -9119,6 +9118,7 @@
 0.0.0.0 ads.ibest.com.br
 0.0.0.0 addelivery-engine-api.voodoo-ads.io
 0.0.0.0 rlog-api.under9.co
+0.0.0.0 sp-api.dable.io
 0.0.0.0 pub.skyads.com.vn
 0.0.0.0 ads06.focalink.com
 0.0.0.0 pepreturn-jp.pro
@@ -9433,6 +9433,7 @@
 0.0.0.0 ads-dev.ad4game.com
 0.0.0.0 adserver.eyeonx.ch
 0.0.0.0 gemwin.mobi
+0.0.0.0 sp.analytics.yahoo.com
 0.0.0.0 i-adq.mediation.unity3d.com
 0.0.0.0 ct.niu.xunlei.com
 0.0.0.0 rpt-ads.vidaahub.com
@@ -9685,7 +9686,6 @@
 0.0.0.0 adserver.virtuous.co.uk
 0.0.0.0 fpa.ero-advertising.com
 0.0.0.0 d3.sinaimg.cn
-0.0.0.0 oxvurilzsoftware-pro.pages.dev
 0.0.0.0 analytics.nanda.vn
 0.0.0.0 beta.ads.zalo.me
 0.0.0.0 marchadvertisingnetwork8.com
@@ -10510,6 +10510,7 @@
 0.0.0.0 alternativos.iw-advertising.com
 0.0.0.0 onlineads.magicvalley.com
 0.0.0.0 ad.hk.doubleclick.net
+0.0.0.0 sp.advertising.com
 0.0.0.0 api-proxy.bee7.com
 0.0.0.0 adapi.izuiyou.com
 0.0.0.0 analytics.tiktok.com
@@ -10669,7 +10670,6 @@
 0.0.0.0 api.domob.cn
 0.0.0.0 click.adv.livedoor.com
 0.0.0.0 adv.admeme.net
-0.0.0.0 confirmation-advanced-reserv538926.com
 0.0.0.0 cpc.click.alimama.com
 0.0.0.0 click.infoblox.com
 0.0.0.0 analytics.greenmountainenergy.com
@@ -11309,7 +11309,6 @@
 0.0.0.0 y0.extreme-dm.com
 0.0.0.0 tracking.adstrategysites.com
 0.0.0.0 ww135.smartadserver.com
-0.0.0.0 www.deltanzio-pro-760.com
 0.0.0.0 www.anayasamahkemesi.pro
 0.0.0.0 tran.mediav.com
 0.0.0.0 vs22.gzct.u3.ucweb.com
@@ -11517,6 +11516,7 @@
 0.0.0.0 vads.vn
 0.0.0.0 tex.ero-advertising.com
 0.0.0.0 www.ad2.ero-advertising.com
+0.0.0.0 www.calabvent-pro.pages.dev
 0.0.0.0 vs31.bj2ct.u3.ucweb.com
 0.0.0.0 vastx.moatads.com
 0.0.0.0 tracking.yohoads.com
@@ -11580,7 +11580,6 @@
 0.0.0.0 ssp.pro.cn
 0.0.0.0 www.adsniper.ru
 0.0.0.0 www.ad2.api.ero-advertising.com
-0.0.0.0 sp-api.dable.io
 0.0.0.0 tag-dev.sp.advertising.com
 0.0.0.0 www.rainewsvox.pro
 0.0.0.0 ushealthyadvisor.com
@@ -11668,7 +11667,6 @@
 0.0.0.0 www.zisdkb.naim-sounds.com
 0.0.0.0 umbs.ero-advertising.com
 0.0.0.0 update.postimp-ofw.fyber.com
-0.0.0.0 www.hl1n.pro
 0.0.0.0 v.adintl.cn
 0.0.0.0 w.gdown.baidu.com
 0.0.0.0 www.vabokougiu.pro
@@ -11872,7 +11870,6 @@
 0.0.0.0 updatesecure.pro
 0.0.0.0 www.mmnetwork.mobi
 0.0.0.0 stat.adbana.com
-0.0.0.0 www.candor-dividholden.pro
 0.0.0.0 vs25.bj2ct.u3.ucweb.com
 0.0.0.0 wcdn.megawin88.mobi
 0.0.0.0 www.ero-advertising.com
@@ -11950,7 +11947,6 @@
 0.0.0.0 vs17.gzcu.u3.ucweb.com
 0.0.0.0 ww1.leadboltads.net
 0.0.0.0 ww690.smartadserver.com
-0.0.0.0 sp.analytics.yahoo.com
 0.0.0.0 www.nectarpondil.pro
 0.0.0.0 www.universal-traffic.com
 0.0.0.0 www.adserver.net
@@ -12011,6 +12007,7 @@
 0.0.0.0 spot-01.trackingpro.pro
 0.0.0.0 tynavogrows-pro.com
 0.0.0.0 z.blogads.com
+0.0.0.0 www.zondagpt-click.pages.dev
 0.0.0.0 www.dynamicedge-ai-pro.com
 0.0.0.0 track.mclick.mobi
 0.0.0.0 stnetsdk.vivo.com.cn
@@ -12116,6 +12113,7 @@
 0.0.0.0 unconf.mobad.ijinshan.com
 0.0.0.0 upoll.umengcloud.com
 0.0.0.0 ww14.smartadserver.com
+0.0.0.0 www.brightcapitgate-pro.pages.dev
 0.0.0.0 titanads3.com
 0.0.0.0 www.za45c9.angeltoursandadventure.com
 0.0.0.0 svastx.moatads.com
@@ -12243,6 +12241,7 @@
 0.0.0.0 www.exactadvertising.com
 0.0.0.0 www.workwearsstore.pro
 0.0.0.0 update.wtag.adaptv.advertising.com
+0.0.0.0 www.thalvoxboost-click.pages.dev
 0.0.0.0 vs1.bj2cm.u3.ucweb.com
 0.0.0.0 vs9.bj2.u3.ucweb.com
 0.0.0.0 vipads.cc
@@ -12462,7 +12461,6 @@
 0.0.0.0 video-ads.rubiconproject.com
 0.0.0.0 vs19.bj2.u3.ucweb.com
 0.0.0.0 ww2060.smartadserver.com
-0.0.0.0 souka.iptvzj.com
 0.0.0.0 vs14.bj2.u3.ucweb.com
 0.0.0.0 vs5.bj2cu.u3.ucweb.com
 0.0.0.0 vae-bid.adsrvr.org
@@ -12527,6 +12525,7 @@
 0.0.0.0 stg-data-my.ads.heytapmobile.com
 0.0.0.0 upush.res.meizu.com
 0.0.0.0 www.avonex-pro.pro
+0.0.0.0 thalvoxboost-click.pages.dev
 0.0.0.0 uqypxqdeadsld.com
 0.0.0.0 test.adsp.xunlei.com
 0.0.0.0 www.phoenixads.co.in
@@ -12664,7 +12663,7 @@
 0.0.0.0 www.larepubblicad.pro
 0.0.0.0 www.t-analytics.com
 0.0.0.0 wa.gtimg.com
-0.0.0.0 www.oxvurilzsoftware-pro.pages.dev
+0.0.0.0 zondagpt-click.pages.dev
 0.0.0.0 www.yn6g1s.aiadvocatellc.com
 0.0.0.0 www.advertlets.com
 0.0.0.0 store.iqiyi.com
@@ -12929,6 +12928,7 @@
 0.0.0.0 www.zelantezza.pro
 0.0.0.0 traffic.nvcms.net
 0.0.0.0 valorserena.pro
+0.0.0.0 www.truly1-ad63.cfd
 123.6.13.6 hugeota.d.miui.com
 0.0.0.0 vs17.bj2ct.u3.ucweb.com
 0.0.0.0 www.adserver.janes.org
@@ -13062,6 +13062,7 @@
 0.0.0.0 www.lanzous.com
 0.0.0.0 winda-poznan-pro.base44.app
 0.0.0.0 tvads.alphonso.tv
+0.0.0.0 uads.cc
 0.0.0.0 vs13.bj2cm.u3.ucweb.com
 0.0.0.0 www.office-365-pl.gamer.gd
 0.0.0.0 www.keen-swaptorelle.pro
@@ -13210,9 +13211,7 @@
 0.0.0.0 vs30.bj2cu.u3.ucweb.com
 0.0.0.0 www.adnxs.com
 0.0.0.0 xinhuanet.adsame.com
-0.0.0.0 sp.advertising.com
 0.0.0.0 vs31.bj2cm.u3.ucweb.com
-0.0.0.0 www.accruewell.pro
 0.0.0.0 zs14.cnzz.com
 0.0.0.0 tags-cdn.deployads.com
 0.0.0.0 view.mediav.com
@@ -13232,7 +13231,6 @@
 0.0.0.0 www.revstoiteio.pro
 0.0.0.0 vs14.bj2ct.u3.ucweb.com
 0.0.0.0 w9.gskwai.com
-0.0.0.0 www.confirmation-advanced-reserv538926.com
 0.0.0.0 www.googleadservices.com
 0.0.0.0 wildcard.moatads.com.edgekey.net
 0.0.0.0 vs11.bj2.u3.ucweb.com
@@ -13343,7 +13341,6 @@
 0.0.0.0 www.ad5.banners.ero-advertising.com
 0.0.0.0 yumao.puata.info
 0.0.0.0 t4.agrantsem.com
-0.0.0.0 www.candordividholden-uk.pro
 0.0.0.0 vads.net.vn
 0.0.0.0 www.eurovitaai.pro
 0.0.0.0 www.fast-renteskapet.pro
@@ -13642,7 +13639,6 @@
 0.0.0.0 www.org-upgrade.com
 0.0.0.0 zisdkb.stapleclassics.com
 0.0.0.0 vs13.gzct.u3.ucweb.com
-0.0.0.0 textads.biz
 0.0.0.0 tracking06.ad4game.com
 0.0.0.0 traffic.hyteck.de
 0.0.0.0 vtyqy.admaster.com.cn
@@ -13652,7 +13648,6 @@
 0.0.0.0 www.ypmadserver.com
 0.0.0.0 ssp.tanx.com
 0.0.0.0 www.e-hpaces.ero-advertising.com
-0.0.0.0 www.finzy7-ad49.sbs
 0.0.0.0 trioadvisor.fr
 0.0.0.0 wbpctips.mobile.sina.cn
 0.0.0.0 tracking02.ad4game.com
@@ -13828,7 +13823,6 @@
 0.0.0.0 www.naughty-traffic.com
 0.0.0.0 www-banner.chat.ru
 0.0.0.0 www.umbs.ero-advertising.com
-0.0.0.0 soul-ad.soulapp.cn
 0.0.0.0 www.123win.pro
 0.0.0.0 vast.adsafeprotected.com
 0.0.0.0 www.tracking.ero-advertising.com
@@ -14091,7 +14085,6 @@
 0.0.0.0 www.jasnaskala.pro
 0.0.0.0 www.vestmarel.pro
 0.0.0.0 vs23.gzcm.u3.ucweb.com
-0.0.0.0 sourcoireadvisory.com
 0.0.0.0 tosv.boe.byted.org
 0.0.0.0 v6.cnzz.com
 0.0.0.0 tapixesa.pro
@@ -14125,6 +14118,7 @@
 0.0.0.0 v9.cnzz.com
 0.0.0.0 uxip.meizu.com
 0.0.0.0 sundaysky-sync-us.teads.tv
+0.0.0.0 truly1-ad63.cfd
 0.0.0.0 t-in.ads.heytapmobile.com
 0.0.0.0 www.kuvrothelx-app-pro.pages.dev
 0.0.0.0 xo88.pro
