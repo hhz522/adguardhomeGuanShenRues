@@ -1,19 +1,12 @@
 [关圣®云去广告DNS 去广告规则列表]
 ! Title: modify.txt
-! Last Modified: 2026-12-13 20:31:34
+! Last Modified: 2026-12-14 14:11:36
 ! Homepage: https://github.com/guandasheng/TheBestAdrules/
 ! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt)
 *-ad.video.yximgs.com*
 *-ad.sm.cn*
 *-be-pack-sign.pglstatp-toutiao.com*
 *-ad.wtzw.com*
-! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/lingeringsound/10007_auto/master/reward)
-::1 localhost
-#@coolapk 1007
-::1 ip6-loopback
-::1 ip6-localhost
-::2 ip6-localhost
-::3 ip6-localhost
 ! 👇This Part Merge from: GOODBYEADS (https://github.com/Potterli20/file/releases/download/github-hosts/Accelerate-Hosts.txt)
 2001:4860:4846:400::           geller-pa.googleapis.com
 2607:f8b0:4001:c68::64         www3.l.google.com
@@ -636,6 +629,13 @@ fd3e:4f5a:5b81::1              dns.msftncsi.com
 ||*register.appsflyersdk.com^
 /^.+stat\.kugou\.com/
 ||*.exaapi.com^
+! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/lingeringsound/10007_auto/master/reward)
+::1 localhost
+#@coolapk 1007
+::1 ip6-loopback
+::1 ip6-localhost
+::2 ip6-localhost
+::3 ip6-localhost
 ! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_full.txt)
 -skadsdkless.appsflyersdk.com^
 .n.2.1.js^
@@ -684,6 +684,7 @@ fd3e:4f5a:5b81::1              dns.msftncsi.com
 -spiky.clevertap-prod.com^
 .webhop.net^
 /^139\.45\.197\.2(4[0-9]|5[0-4]):/
+://tru.am^
 .3.n.2.2.l30.js
 .3.n.2.1.l50.js
 /^94\.242\.247\.(2[0-9]|3[0-2]):/
@@ -691,6 +692,7 @@ fd3e:4f5a:5b81::1              dns.msftncsi.com
 /^23\.109\.170\.(18[7-9]|19[0-2])$/
 -ulog.*.kwai-pro.com^
 wykop.pl$badfilter
+.ay.delivery^
 .is.traff-numerical.info^
 ||clarity.ms^|
 .potopy.ru^
@@ -722,11 +724,6 @@ wykop.pl$badfilter
 /^23\.109\.73\.\d{3}/
 ####################################################################################
 ! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_full.txt)
-.ay.delivery^
-://tru.am^
-! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_full.txt)
-.stape.net
-! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_full.txt)
 @@||click.appcast.io^|
 @@/\.(gif|jpe?g|png|webp)#(\/?.+)?(\/(ad)s?\/|\/ad-)/
 @@||cl.link-ag.net^|
@@ -746,6 +743,7 @@ wykop.pl$badfilter
 @@||cmp.inmobi.com^|
 @@||api.karte.io^|
 @@|affiliate.notion.so^|
+.stape.net
 @@||links.e.theatlantic.com^|
 @@||go.adjust.com^|
 @@||goto.walmart.com^|
@@ -960,26 +958,6 @@ wykop.pl$badfilter
 @@||unsubscribe.email.premierleague.com^|
 @@||sax.sina.com.cn^|
 ! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_full.txt)
-||ubuntu.org^$denyallow=you-were-likely-looking-for-ubuntu.com
-||githu.com^$denyallow=you-were-likely-looking-for-github.com
-||steamconnu*$denyallow=likely-a-fake-malware-version-of-steamcommunity.com
-||githubt.com^$denyallow=you-were-likely-looking-for-githubusercontent.com
-||*serror*.wo.com.cn^
-://popupblockergold.
-/^(https?|tcp|iquic)://(apps?|best|competition|game|mobile|play|prize|reward|sweeps)\d{2,8}\.[a-z-]{5,22}\d{1,8}\.(icu|life|live).*$/
-||snapchat.cm^$denyallow=malware-typo-squatter-of-snapchat.com
-||githubu.com^$denyallow=you-were-likely-looking-for-githubusercontent.com
-||steancomm*$denyallow=likely-a-fake-malware-version-of-steamcommunity.com
-/^(.*[./])?discord[a-z0-9-]{1,}\.gifts?(/.*)?$/
-*watson.events.data.microsoft.com^
-||steamcommin*$denyallow=likely-a-fake-malware-version-of-steamcommunity.com
-||arc.msn.com^$ctag=~device_pc|~os_windows
-||githubuser.com^$denyallow=you-were-likely-looking-for-githubusercontent.com
-||wix.cm^$denyallow=malware-typo-squatter-of-wix.com
-||wgithub.com^$denyallow=you-were-likely-looking-for-githubusercontent.com
-://adblock-pro-download.
-||speedtest.com^$denyallow=you-were-likely-looking-for-speedtest.net
-! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_full.txt)
 *skobutikks.com^
 *.zoomino.
 -460x68.
@@ -1008,12 +986,15 @@ wykop.pl$badfilter
 *.csyouxi.
 *.keydot.
 /^165\.231\.152\.[12]?\d?\d$/
+||githubt.com^$denyallow=you-were-likely-looking-for-githubusercontent.com
 *norges.com^
 ||de.ioam.de^$ctag=device_tv
 *.99g99.
 /(https?:\/\/)104\.198\..{100,}/
 *.bmw100.
+||githubuser.com^$denyallow=you-were-likely-looking-for-githubusercontent.com
 /^23\.109\.150\.[12]?\d?\d$/
+||wgithub.com^$denyallow=you-were-likely-looking-for-githubusercontent.com
 -988x60.
 /^(https?|tcp|iquic)://\d\d?\.[a-z0-9-]{1,}\.(club|me)(/.*)?$/
 /^23\.109\.248\.[12]?\d?\d$/
@@ -1029,6 +1010,7 @@ wykop.pl$badfilter
 *robux*robux*.blogspot.com^
 .wap.x4399.com^
 ://ads-img2026.
+||*serror*.wo.com.cn^
 /^178\.253\.47\.[12]?\d?\d$/
 *sneakersdkshop.com^
 ://ww26.$denyallow=ww26.autotask.net|practically_always_leads_to_a_domain_parking_service_known_for_malware.*
@@ -1041,19 +1023,24 @@ wykop.pl$badfilter
 *.mr66.
 ://adbrbk.
 *skonorgeeu.com^
+||githu.com^$denyallow=you-were-likely-looking-for-github.com
 *.hxad.
 *.qq937.
 *skorrea.com.se^
 ://analytics-beacon.
 ://sgtm.
 *.my5058.
+||steancomm*$denyallow=likely-a-fake-malware-version-of-steamcommunity.com
 /^172\.255\.6\.(\d\d?|(17?|2)[0-689]\d)$/
 *.cnnetallyads.
 *.wan789.
+||arc.msn.com^$ctag=~device_pc|~os_windows
 ://ww40.
 ://ww18.$denyallow=ww18.autotask.net|ww18.pornhoarder.tv|practically_always_leads_to_a_domain_parking_service_known_for_malware.*
+||wix.cm^$denyallow=malware-typo-squatter-of-wix.com
 *.9bcpm.
 .file-downloads.outbound-links.js
+||ubuntu.org^$denyallow=you-were-likely-looking-for-ubuntu.com
 -1321533417.cos.
 /^139\.45\.197\.[12]?\d?\d$/
 *.xian.cm.
@@ -1105,6 +1092,7 @@ wykop.pl$badfilter
 *.xixianad.
 ://ww44.
 ://ww32.
+*watson.events.data.microsoft.com^
 -729x91-
 /^(.*://)?208\.91\.197\.\d{1,3}(/.*)?$/
 *.yiqiwin.
@@ -1122,6 +1110,7 @@ wykop.pl$badfilter
 /^104\.160\.10\.[12]?\d?\d$/
 *.pv-indexurl.
 *.9ecpm.
+||snapchat.cm^$denyallow=malware-typo-squatter-of-snapchat.com
 ://ww5.$denyallow=ww5.ikea.com|ww5.msu.ac.zw|ww5.autotask.net|ww5.pornhoarder.tv
 *.hosting24.
 *.ubcpm.
@@ -1202,6 +1191,7 @@ wykop.pl$badfilter
 .m.qiuwu.net^
 *.9dcpm.
 *.jugao.
+||speedtest.com^$denyallow=you-were-likely-looking-for-speedtest.net
 -720x90.
 -720x90-
 -300x600.
@@ -1320,6 +1310,7 @@ wykop.pl$badfilter
 ://virtualbox.download.
 /^165\.231\.10\.[12]?\d?\d$/
 ://ww29.
+/^(.*[./])?discord[a-z0-9-]{1,}\.gifts?(/.*)?$/
 ://rufus.download.
 *.cpm360.com
 *.biz5.sandai.net
@@ -1334,6 +1325,7 @@ wykop.pl$badfilter
 *usafactoryoutlet.com^
 *.gyy1314.
 -728.90.
+||githubu.com^$denyallow=you-were-likely-looking-for-githubusercontent.com
 .booking.com-id*
 *.gamediad.
 ://java.download.
@@ -1371,6 +1363,7 @@ wykop.pl$badfilter
 |atlassian.com|$dnstype=TXT
 -300-250.
 *.pv-indexcpm.
+://popupblockergold.
 ://t.targito.
 *factoryoutletsuk.
 |adobe.com|$dnstype=TXT
@@ -1404,6 +1397,7 @@ wykop.pl$badfilter
 *norgesalg.com^
 .gatracking.js
 *norgesalgs.com^
+/^(https?|tcp|iquic)://(apps?|best|competition|game|mobile|play|prize|reward|sweeps)\d{2,8}\.[a-z-]{5,22}\d{1,8}\.(icu|life|live).*$/
 ://openedlog.
 *.jixing1.
 /^192\.243\.61\.[12]?\d?\d$/
@@ -1414,6 +1408,7 @@ wykop.pl$badfilter
 ://ww7.$denyallow=ww7.be|ww7.readsnk.com|ww7.autotask.net|ww7.pornhoarder.tv
 ://vidiq.download.
 *.r.arpg2.
+://adblock-pro-download.
 .900x100.
 *salgnorge.com^
 ://5.101.45.
@@ -1427,6 +1422,7 @@ wykop.pl$badfilter
 ://46.148.114.
 /(https?:\/\/)216\.21\..{100,}/
 *danmarkdk.com^
+||steamcommin*$denyallow=likely-a-fake-malware-version-of-steamcommunity.com
 ://soekpakke*.blogspot.com^
 ://cmpworker.
 ://91.243.42.
@@ -1451,6 +1447,7 @@ wykop.pl$badfilter
 ://ww10.$denyallow=ww10.autotask.net|ww10.pornhoarder.tv|practically_always_leads_to_a_domain_parking_service_known_for_malware.*
 ://ww17.$denyallow=ww17.autotask.net|ww17.pornhoarder.tv|practically_always_leads_to_a_domain_parking_service_known_for_malware.*
 *.flunion.
+||steamconnu*$denyallow=likely-a-fake-malware-version-of-steamcommunity.com
 *.oizu.
 ://elqtrk.
 -468x70.
